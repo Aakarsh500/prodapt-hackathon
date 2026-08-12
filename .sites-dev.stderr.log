@@ -1,0 +1,29 @@
+[31m(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error: The following dependencies are imported but could not be resolved:
+
+  [36mreact-loading-skeleton[31m [37m[2m(imported by C:/Users/Aakarsh/Desktop/prodapt/app/_sites-preview/SkeletonPreview.tsx)[22m[31m
+  [36mreact-loading-skeleton/dist/skeleton.css[31m [37m[2m(imported by C:/Users/Aakarsh/Desktop/prodapt/app/_sites-preview/SkeletonPreview.tsx)[22m[31m
+
+Are they installed?
+    at file:///C:/Users/Aakarsh/Desktop/prodapt/node_modules/vite/dist/node/chunks/node.js:31510:33
+    at async file:///C:/Users/Aakarsh/Desktop/prodapt/node_modules/vite/dist/node/chunks/node.js:23242:15[39m
+[31m(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error: The following dependencies are imported but could not be resolved:
+
+  [36mreact-loading-skeleton/dist/skeleton.css[31m [37m[2m(imported by C:/Users/Aakarsh/Desktop/prodapt/app/_sites-preview/SkeletonPreview.tsx)[22m[31m
+  [36mreact-loading-skeleton[31m [37m[2m(imported by C:/Users/Aakarsh/Desktop/prodapt/app/_sites-preview/SkeletonPreview.tsx)[22m[31m
+
+Are they installed?
+    at file:///C:/Users/Aakarsh/Desktop/prodapt/node_modules/vite/dist/node/chunks/node.js:31510:33
+    at async file:///C:/Users/Aakarsh/Desktop/prodapt/node_modules/vite/dist/node/chunks/node.js:23242:15[39m
+[31m(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error: The following dependencies are imported but could not be resolved:
+
+  [36mreact-loading-skeleton[31m [37m[2m(imported by C:/Users/Aakarsh/Desktop/prodapt/app/_sites-preview/SkeletonPreview.tsx)[22m[31m
+  [36mreact-loading-skeleton/dist/skeleton.css[31m [37m[2m(imported by C:/Users/Aakarsh/Desktop/prodapt/app/_sites-preview/SkeletonPreview.tsx)[22m[31m
+
+Are they installed?
+    at file:///C:/Users/Aakarsh/Desktop/prodapt/node_modules/vite/dist/node/chunks/node.js:31510:33
+    at async file:///C:/Users/Aakarsh/Desktop/prodapt/node_modules/vite/dist/node/chunks/node.js:23242:15[39m
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.
+Detected multiple renderers concurrently rendering the same context provider. This is currently unsupported.

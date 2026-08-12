@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: venturearena
+      POSTGRES_USER: venturearena
+      POSTGRES_PASSWORD: venturearena
+    ports:
+      - "5432:5432"
+    volumes:
+      - venturearena_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U venturearena -d venturearena"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./services/api
+    environment:
+      DATABASE_URL: postgresql+psycopg://venturearena:venturearena@postgres:5432/venturearena
+      DEMO_MODE: "true"
+      CORS_ORIGINS: http://localhost:3000
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  voice-agent:
+    build: ./services/voice-agent
+    profiles: ["connected"]
+    env_file: .env
+    depends_on:
+      - api
+
+volumes:
+  venturearena_pg:
+
